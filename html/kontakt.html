@@ -24,14 +24,17 @@
 
     <main>
         <h2>Kontakt</h2>
-        <form action="formular-sent.html">
-            <label>Name:</label>
-            <input type="text" name="name">
-            <label>E-Mail:</label>
-            <input type="text" name="email">
-            <label>Nachricht:</label>
-            <input type="text" name="nachricht">
-            <button type="submit">Absenden</button>
+        <form action="formular-sent.html" class="contact-form" method="get">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">E-Mail:</label>
+            <input type="email" id="email" name="email" required <!-- muss ausgefüllt werden zum Abschicken --> />
+
+            <label for="nachricht">Nachricht:</label>
+            <textarea id="nachricht" name="nachricht" rows="5" required></textarea> <!-- ist einfach eine andere art von textfeld -->
+
+            <button type="submit" class="button">Absenden</button>
         </form>
     </main>
 
