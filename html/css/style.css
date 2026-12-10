@@ -78,17 +78,23 @@ h4 {
     font-size: var(--size-h4);
     color: var(--primary-light);
     font-weight: bold;
-    /*ALLES GROSS*/
-    text-transform: uppercase;
+    text-transform: uppercase; /*alles grossgeschrieben*/
     letter-spacing: 20%;
+}
+
+header {
+    position: sticky; /*bleibt beim Scrollen oben hängen*/
+    top: 0; /*dass der Header direkt am oberen Rand klebt*/
+    z-index: 1; /*bestimmt Ebene, heisst dass der Header eine Ebene über anderen Elementen ist*/
+    background-color: var(--bg-color-light);
 }
 
 .topnav {
     display: flex;
     flex-direction: row;
     gap: 20%;
-    justify-content: space-between;
-    align-items: center;
+    justify-content: space-between; /*horizontal*/
+    align-items: center; /*vertikal*/
     padding: 30px 50px;
 
     .logo {
@@ -102,14 +108,19 @@ h4 {
     ul {
         display: flex;
         list-style: none;
-        gap: 20px;
+        gap: 30px;
         color: var(--text-color-light);
     }
 
-    a {
+    a, button {
         text-decoration: none;
         color: var(--text-color-light);
         font-size: var(--size-p);
+        border: none; /*damit die box rundherum weggeht*/
+        background: transparent; /*damit die farbe des buttons transparent ist*/
+        &:hover {
+            color: #d4a373;;
+        }
     }
 }
 
@@ -126,6 +137,10 @@ h4 {
         display: flex;
         flex-direction: column; /*dass es untereinander ist*/
         justify-content: center;
+    }
+    .highlight{
+        font-style: italic;
+        color: var(--primary-light);
     }
     .bild {
         img {
@@ -195,7 +210,7 @@ h4 {
     .card{
         width: 450px;
         height: 500px;
-        margin-bottom: 30px;
+        margin-bottom: 40px;
         img {
             width: 436px;
             height: 338px;
@@ -224,9 +239,33 @@ h4 {
 
         .bridges{
             display: grid;
-            grid-template-columns: 1fr 1fr;
+            grid-template-columns: 1fr 1fr; /*wieviele nebeneinander sind*/
             text-align: left;
             margin-left: 200px; /*schiebt das ganze rüber nach rechts*/
         }
     }
+}
+.quote{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 150px 180px;
+    flex-direction: column;
+    text-align: center;
+}
+.quote h1{
+    color: var(--primary-light);
+    font-style: italic;
+}
+
+footer {
+    display: flex;
+    background-color: var(--text-color-light);
+    justify-content: center;
+    padding: 60px;
+    color: var(--bg-color-light);
+    text-transform: uppercase;
+}
+footer p {
+    margin: 0; /*dass es keinen absatz unter der schrift hat*/
 }
