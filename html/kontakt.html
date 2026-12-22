@@ -6,41 +6,51 @@
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Kontakt</title>
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+
 </head>
-<body>
-<script src="js/script.js"></script>
+<body data-theme="light">
 
     <header>
         <nav class="topnav">
-            <div class="logo">88 Keys</div>
+            <div class="logo">88 KEYS</div>
             <ul>
                 <li><a href="index.html">Start</a></li>
                 <button id="theme" class="button">Theme</button>
                 <li><a href="kontakt.html">Kontakt</a></li>
                 <li><a href="uebermich.html">Über Mich</a></li>
             </ul>
+
         </nav>
     </header>
 
-    <main>
+    <main class="kontakt">
         <h2>Kontakt</h2>
         <form action="formular-sent.html" class="contact-form" method="get">
             <label for="name">Name:</label>
             <input type="text" id="name" name="name" required />
 
             <label for="email">E-Mail:</label>
-            <input type="email" id="email" name="email" required <!-- muss ausgefüllt werden zum Abschicken --> />
+            <input type="email" id="email" name="email" required /> <!-- muss ausgefüllt werden zum Abschicken -->
 
             <label for="nachricht">Nachricht:</label>
             <textarea id="nachricht" name="nachricht" rows="5" required></textarea> <!-- ist einfach eine andere art von textfeld -->
 
-            <button type="submit" class="button">Absenden</button>
+            <button type="submit" class="submit-button">Absenden</button>
         </form>
     </main>
 
     <footer>
         <p>&copy; 88 Keys, a thousand feelings</p>
     </footer>
+
+<script src="js/script.js"></script>
 
 </body>
 </html>
