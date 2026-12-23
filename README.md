@@ -1,1 +1,9 @@
-# mein Im1projekt
+# Mein Im1projekt
+
+Reflexion
+
+Für das Modul Interaktive Medien I habe ich eine Website über mein Piano gestaltet und habe diese "88 Keys, a thousand feelings" genannt, eben weil es darstellen soll, dass es eben mehr ist als nur 88 Tasten. Ich habe die Schriftarten Playfair Display und DM Sans gewählt, weil diese gut lesbar sind und trotzdem auch ästetisch gut dazu passen. Und farblich habe ich mich für warme Beigetöne entschieden.
+Technisch habe ich mit semantischem HTML, CSS-Variablen, Flexbox, Grid und einer Media Query für Mobilgeräte gearbeitet. Der Light/Dark Mode habe ich mit JavaScript umgesetzt. Den Einstieg in HTML fand ich gut machbar: Ich habe die Grundlagen schnell verstanden und das Grundgerüst an einem Tag erstellt. Am schwierigsten war das CSS es, vor allem dann die Bilder in der mobilen Version richtig anzuordnen.
+Meinen Figma-Entwurf habe ich grösstenteils so umgesetzt so wie ich wollte. Abweichend davon habe ich die Bilder abgerundet, weil ich das stimmiger fand. Das Hamburger-Menü habe ich aus Zeitgründen weggelassen, da die Navigation auch ohne funktioniert.
+Eine weitere Herausforderung war die Ordnerstruktur: Weil meine Startseite in einem Unterordner lag, erschien beim Aufrufen der Domain «Forbidden». Dabei habe ich gelernt, wie wichtig der Speicherort der index.html und korrekte Dateipfade sind. Beim nächsten Projekt würde ich die Struktur von Anfang an sauber planen und früher auf verschiedenen Bildschirmgrössen testen.
+Als Unterstützung habe ich ChatGPT und Claude verwendet, vor allem um zu fragen, wie ich bei einem bestimmten Schritt vorgehen muss. Die Umsetzung habe ich nicht einfach der KI überlassen, sondern versucht, die Schritte selbst zu machen.
