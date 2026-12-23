@@ -44,7 +44,13 @@ body {
     font-family: var(--font-body);
     color: var(--text-color);
     max-width: 1512px;
-    min-height: 100%;
+    display: flex;
+    flex-direction: column; /*ordnet die Elemente (Header, Main, Footer) untereinander an, also vertikal*/
+    min-height: 100vh; /*bedeutet Viewport Height (Fensterhöhe)*/
+    min-height: 100dvh; /*berücksichtigt die tatsächlich verfügbare Höhe des Browserfensters für Mobile version wichtig*/
+}
+main {
+    flex: 1; /*soll den verfügbaren freien Platz einnehmen*/
 }
 
 /*Schriften */
@@ -206,7 +212,7 @@ header {
 }
 
 body[data-theme="dark"] .herz {
-    filter: invert(1);
+    filter: invert(1); /*dass das herz im darkmode weiss ist*/
 }
 
 .songwriting {
@@ -275,6 +281,7 @@ footer {
     padding: 60px;
     color: var(--bg-color);
     text-transform: uppercase;
+    bottom: 0;
 }
 footer p {
     margin: 0; /*dass es keinen absatz unter der schrift hat*/
@@ -283,6 +290,7 @@ footer p {
 /* Kontaktseite */
 .kontakt{
     padding: 80px 180px;
+
     h2{
         margin-bottom: 60px;
     }
@@ -372,6 +380,28 @@ footer p {
     }
 }
 
+/*Formular sent*/
+.formular {
+    display: flex;
+    flex-direction: column; /*dass es untereinander ist*/
+    padding: 50px 180px;
+    .submit-button{
+        display: inline-flex;
+        text-decoration: none;
+        justify-content: center;
+        align-items: center;
+        background-color: var(--text-color);
+        border: none;
+        color: var(--bg-color);
+        width: 175px;
+        height: 30px;
+        border-radius: 8px;
+            &:hover {
+                color: #d4a373;;
+            }
+    }
+}
+
 
 /*Breakpoints*/
 /* Mobile Version für iPhone 15 Pro */
@@ -385,14 +415,7 @@ footer p {
         --size-p: 15px;
     }
 
-    body {
-        width: 100%;
-        max-width: 100%;
-        overflow-x: hidden;
-    }
-
     section {
-        margin-bottom: 20px;
         box-sizing: border-box;
     }
 
@@ -423,7 +446,7 @@ footer p {
     .feelings .text, .songwriting .text,
     .songwriting .card, .uebermich .text,
     .contact-form {
-        width: 100%;
+        width: 100%; /*Element soll die gesamte verfügbare Breite seines übergeordneten Elements einnehmen*/
         height: auto;
     }
 
@@ -440,18 +463,24 @@ footer p {
         height: 220px;
         object-fit: cover;
         object-position: center;
-        transform: scale(1.3);
+        transform: scale(1.3); /*bild zoomen*/
     }
 
     /* Andere Bilder */
-    .piano img, .feelings img,
-    .songwriting img, .uebermich img {
+    .piano .card img,
+    .feelings .bild img,
+    .songwriting .card img,
+    .uebermich .bild img {
         display: block;
-        width: 85%;
-        max-width: 100%;
+        width: 100%;
         height: auto;
         margin: 0 auto;
         border-radius: 20px;
+    }
+
+    .feelings .bild,
+    .uebermich .bild {
+        width: 100%;
     }
 
     /* Songwriting */
@@ -473,8 +502,7 @@ footer p {
         grid-template-columns: 1fr;
         margin-left: 0;
     }
-
-    /* Zitat */
+    
     .quote {
         padding: 40px 25px;
     }
@@ -521,6 +549,11 @@ footer p {
     /* Impressum */
     .impressum {
         gap: 20px;
+    }
+
+    /* Formular gesendet */
+    .formular {
+        padding: 40px 25px;
     }
 
     /* Footer */
