@@ -5,8 +5,9 @@
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, viewport-fit=cover">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Kontakt</title>
-    <link rel="stylesheet" href="css/style.css" />
+
+    <title>88 Keys</title>
+    <link rel="stylesheet" href="../css/style.css" />
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,42 +16,31 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
 
 </head>
-<body data-theme="light">
+<body>
 
     <header>
         <nav class="topnav">
-            <div class="logo">88 KEYS</div>
+            <div class="logo">88 Keys</div>
             <ul>
                 <li><a href="index.html">Start</a></li>
-                <button id="theme" class="button">Theme</button>
+                <li><button id="theme" class="button" type="button">Theme</button></li>
                 <li><a href="kontakt.html">Kontakt</a></li>
                 <li><a href="uebermich.html">Über Mich</a></li>
             </ul>
-
         </nav>
     </header>
 
-    <main class="kontakt">
-        <h2>Kontakt</h2>
-        <form action="formular-sent.html" class="contact-form" method="get">
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" required />
-
-            <label for="email">E-Mail:</label>
-            <input type="email" id="email" name="email" required /> <!-- muss ausgefüllt werden zum Abschicken -->
-
-            <label for="nachricht">Nachricht:</label>
-            <textarea id="nachricht" name="nachricht" rows="5" required></textarea> <!-- ist einfach eine andere art von textfeld -->
-
-            <button type="submit" class="submit-button">Absenden</button>
-        </form>
+    <main class="formular">
+        <h2>Vielen Dank!</h2>
+        <h3>Deine Nachricht wurde erfolgreich übermittelt.</h3>
+        <a href="index.html" class="submit-button">Zurück zur Startseite</a>
     </main>
 
     <footer>
         <p>&copy; 88 Keys, a thousand feelings</p>
     </footer>
 
-<script src="js/script.js"></script>
+    <script src="../js/script.js"></script>
 
 </body>
 </html>
